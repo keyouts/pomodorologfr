@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minuteur Pomodoro</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="center-wrapper">
+    <div class="widget">
+      <h1>Minuteur Pomodoro</h1>
+      <div class="timer-display" id="timerDisplay">25:00</div>
+      <div class="controls">
+        <button onclick="startPomodoro()">Démarrer</button>
+        <button onclick="resetPomodoro()">Réinitialiser</button>
+      </div>
+      <div class="log-section">
+        <h2>Pomodoros terminés</h2>
+        <ul id="pomodoroLog"></ul>
+      </div>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
+
